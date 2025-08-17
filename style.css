@@ -1,0 +1,56 @@
+ header {
+    background-color: whitesmoke;
+    text-align:center;
+    height:150px;
+    width:100%;
+}
+
+
+
+header h1 {
+            color: transparent;
+            font-size: 74px;
+            background-image: url('foto/foto1.jpg');
+            -webkit-background-clip: text;
+            background-clip: text;
+          -webkit-fill-color:transparent;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            font-family: 'Lucida Sans';
+        }
+
+body{
+       background-image:url('foto/foto1.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column; /* Pune elementele pe verticală */
+            justify-content: center; /* Centrează elementele pe verticală */
+            align-items: center; /* Centrează elementele pe orizontală */
+            min-height: 100vh; /* Asigură că întreaga pagină este utilizată */
+            margin: 0;
+      
+     }
+
+
+     
+    .cadru {
+      width: 500px;
+      height: 400px;
+      background-color: whitesmoke; /* fundal alb */
+      display: flex;
+      flex-direction: column;  /* imagine + titlu unul sub altul */
+      justify-content: center; /* centru vertical */
+      align-items: center;     /* centru orizontal */
+      text-align: center;
+      border-radius: 10px;     /* colțuri rotunjite */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .cadru img {
+      height:300px;
+      width:400px;
+      border-radius: 5px;
+    }
